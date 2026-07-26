@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CompuTax Academy | Learn Today, Achieve Tomorrow</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <p class="marquee">Welcome to CompuTax Academy - Learn Today, Achieve Tomorrow</p>
+    <div class="topbar-right">
+      <span>✉ computaxacademyshahpur@gmail.com</span>
+      <span>📞 8102349301, 7488479280</span>
+      <div class="social">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="YouTube">yt</a>
+        <a href="#" aria-label="WhatsApp">wa</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header">
+  <div class="container header-inner">
+    <div class="brand">
+      <img src="logo.jpeg" alt="CompuTax Academy Logo" class="logo-img">
+      <div class="brand-text">
+        <h1>COMPUTAX <span>ACADEMY</span></h1>
+        <p>COMPUTER EDUCATION | ACCOUNTING | TAXATION</p>
+      </div>
+    </div>
+
+    <div class="login-boxes">
+      <form class="login-box branch" id="branchLoginForm">
+        <h4>🏦 BRANCH LOGIN</h4>
+        <input type="text" placeholder="Enter Branch Code" required>
+        <input type="password" placeholder="••••••••" required>
+        <button type="submit">LOGIN</button>
+      </form>
+      <form class="login-box admin" id="adminLoginForm">
+        <h4>👤 ADMIN LOGIN</h4>
+        <input type="text" placeholder="Enter Admin ID" required>
+        <input type="password" placeholder="••••••••" required>
+        <button type="submit">LOGIN</button>
+      </form>
+    </div>
+
+    <div class="contact-quick">
+      <p>📞 Call Now<br><strong>8102349301</strong></p>
+      <p>💬 WhatsApp Us<br><strong>8102349301</strong></p>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">🏠 HOME</a></li>
+        <li><a href="#about">ABOUT US</a></li>
+        <li><a href="#courses">COURSES ▾</a></li>
+        <li><a href="#admission">ADMISSION ▾</a></li>
+        <li><a href="#student-zone">STUDENT ZONE ▾</a></li>
+        <li><a href="#gallery">GALLERY</a></li>
+        <li><a href="#notices">NOTICE BOARD</a></li>
+        <li><a href="#contact">CONTACT US</a></li>
+      </ul>
+      <a href="#apply" class="btn btn-apply">✎ APPLY NOW</a>
+    </div>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <h2>LEARN TODAY</h2>
+      <h1>ACHIEVE TOMORROW</h1>
+      <p class="tagline">Build Skills • Gain Knowledge • Get Success</p>
+      <ul class="hero-badges">
+        <li>🎓 Expert Faculty</li>
+        <li>🖥 Practical Training</li>
+        <li>💰 Affordable Fees</li>
+        <li>🤝 Placement Support</li>
+      </ul>
+      <div class="hero-cta">
+        <a href="#apply" class="btn btn-primary">APPLY NOW ›</a>
+        <a href="#courses" class="btn btn-secondary">EXPLORE COURSES ›</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="hero.jpeg" alt="Students Learning at Computax Academy" class="hero-image-frame">
+    </div>
+  </div>
+</section>
+
+<!-- Popular Courses -->
+<section class="courses" id="courses">
+  <div class="container">
+    <h2 class="section-title">★ OUR POPULAR COURSES ★</h2>
+    <div class="course-grid" id="courseGrid"><!-- injected by script.js --></div>
+    <div class="center-btn"><a href="#courses" class="btn btn-primary">VIEW ALL COURSES ›</a></div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="stats" id="stats">
+  <div class="container stats-grid" id="statsGrid"><!-- injected --></div>
+</section>
+
+<!-- Verification / Admission / Login row -->
+<section class="quick-panels">
+  <div class="container quick-grid">
+    <div class="panel verify-panel">
+      <h4>CERTIFICATE VERIFICATION</h4>
+      <form id="verifyForm">
+        <input type="text" id="certInput" placeholder="Enter Certificate Number" required>
+        <button type="submit">VERIFY</button>
+      </form>
+      <p class="verify-result" id="verifyResult"></p>
+    </div>
+    <div class="panel admission-panel">
+      <h4>ONLINE ADMISSION</h4>
+      <p>Quick &amp; Easy Admission</p>
+      <a href="#apply" class="btn btn-gold">✎ APPLY ONLINE</a>
+    </div>
+    <div class="panel student-panel">
+      <h4>STUDENT LOGIN</h4>
+      <p>Access Your Dashboard</p>
+      <a href="#" class="btn btn-gold">👤 STUDENT LOGIN</a>
+    </div>
+  </div>
+</section>
+
+<!-- Notices / Gallery / Why choose us / Location -->
+<section class="info-grid" id="notices">
+  <div class="container info-grid-inner">
+    <div class="info-card notices-card">
+      <h4>🔔 LATEST NOTICES</h4>
+      <ul id="noticeList"><!-- injected --></ul>
+      <a href="#notices" class="link-more">VIEW ALL NOTICES →</a>
+    </div>
+
+    <div class="info-card gallery-card" id="gallery">
+      <h4>🖼 GALLERY</h4>
+      <div class="gallery-thumbs">
+        <div class="thumb"></div><div class="thumb"></div><div class="thumb"></div>
+      </div>
+      <a href="#gallery" class="link-more">VIEW GALLERY →</a>
+    </div>
+
+    <div class="info-card why-card">
+      <h4>🏆 WHY CHOOSE COMPUTAX ACADEMY?</h4>
+      <ul class="why-list">
+        <li>✔ Industry Expert &amp; Experienced Faculty</li>
+        <li>✔ Government &amp; Private Exam Guidance</li>
+        <li>✔ Modern Computer Lab &amp; Infrastructure</li>
+        <li>✔ Certificate After Course Completion</li>
+        <li>✔ 100% Practical &amp; Job Oriented Courses</li>
+        <li>✔ Small Batch Size</li>
+        <li>✔ Regular Test &amp; Performance Monitoring</li>
+        <li>✔ Lifetime Support for Students</li>
+      </ul>
+    </div>
+
+    <div class="info-card location-card" id="contact">
+      <h4>📍 OUR LOCATION</h4>
+      <p>Sarna - Karnamepur Road<br>Shahpur, Bihar - 802165</p>
+      <p>📞 8102349301, 7488479280</p>
+      <p>✉ computaxacademyshahpur@gmail.com</p>
+      <a href="#" class="btn btn-gold small">📍 VIEW ON MAP</a>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<div class="trust-strip">
+  <div class="container trust-inner">
+    <span>👤 100% Job Oriented Courses</span>
+    <span>🖥 Practical Learning Environment</span>
+    <span>🤝 Trusted by Thousands</span>
+    <span>📈 Building Better Careers</span>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>© 2026 CompuTax Academy. All Rights Reserved.</p>
+    <p><a href="#">Privacy Policy</a> | <a href="#">Terms &amp; Conditions</a></p>
+    <p>Designed with ♥ for Students</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
